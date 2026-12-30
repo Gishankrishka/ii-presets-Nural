@@ -4,7 +4,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 
 ## Available Presets
 
-- **Nural Experience - Fork** (`nural-experience-fork`, v1.0.0) — Nural Expensive - Copy
+- **Nural Experience - Fork** (`nural-experience-fork`, v1.0.1) — Nural Expensive - Copy
 
 ## How to Install
 

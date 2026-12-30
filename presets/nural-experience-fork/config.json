@@ -23,11 +23,11 @@
         "appLaunchAnimation": {
             "curve": "iiAppOpen",
             "enable": true,
+            "managed": true,
             "slideDirection": "auto",
             "speed": 3.2,
             "startPercent": 15,
-            "style": "slide",
-            "managed": true
+            "style": "slide"
         },
         "blur": {
             "advancedOptions": true,
@@ -53,6 +53,7 @@
         "borderColorType": "primary",
         "borderWidth": 1,
         "borderless": true,
+        "bordersManaged": true,
         "colorfulScrollbar": true,
         "customColorSchemes": [],
         "defaultBorderRadius": 18,
@@ -72,17 +73,18 @@
         "gapsIn": 4,
         "gapsOut": 6,
         "globalRounding": "large",
+        "iconTheme": "",
         "iconTintPercentage": 0.6,
         "icons": {
             "enableShapeMask": false,
+            "enableThemed": false,
             "iiPack": {
                 "glyphScale": 1,
                 "plateScale": 1,
                 "shape": "squircle",
                 "source": ""
             },
-            "shapeMask": "Circle",
-            "enableThemed": false
+            "shapeMask": "Circle"
         },
         "ignoreAlpha": 0.092,
         "liquidGlass": {
@@ -153,9 +155,7 @@
                 "termFgBoost": 0.35
             }
         },
-        "wrappedFrameThickness": 6,
-        "iconTheme": "",
-        "bordersManaged": true
+        "wrappedFrameThickness": 6
     },
     "apps": {
         "bluetooth": "kcmshell6 kcm_bluetooth",
@@ -177,27 +177,6 @@
     },
     "background": {
         "activeWidgets": [
-            {
-                "id": "widget_media_neural_fade_1798145498600",
-                "lockBehavior": "hide",
-                "monitors": [
-                    "eDP-1"
-                ],
-                "placementStrategy": "free",
-                "positions": {
-                    "eDP-1": {
-                        "refHeight": 1080,
-                        "refWidth": 1920,
-                        "x": 60,
-                        "y": 692
-                    }
-                },
-                "refHeight": 1080,
-                "refWidth": 1920,
-                "widgetId": "media_neural_fade",
-                "x": 60,
-                "y": 692
-            },
             {
                 "id": "widget_calendar_neural_1798164849380",
                 "lockBehavior": "hide",
@@ -228,17 +207,17 @@
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
-                        "refHeight": 1080,
-                        "refWidth": 1920,
                         "x": 1370,
-                        "y": 420
+                        "y": 480,
+                        "refWidth": 1920,
+                        "refHeight": 1200
                     }
                 },
-                "refHeight": 1080,
+                "refHeight": 1200,
                 "refWidth": 1920,
                 "widgetId": "github_contributions_2x1",
                 "x": 1370,
-                "y": 420
+                "y": 480
             },
             {
                 "id": "widget_bluetooth_headphone_cookie_1798164926956",
@@ -262,27 +241,6 @@
                 "y": 150
             },
             {
-                "id": "widget_quick_actions_1798164948143",
-                "lockBehavior": "hide",
-                "monitors": [
-                    "eDP-1"
-                ],
-                "placementStrategy": "free",
-                "positions": {
-                    "eDP-1": {
-                        "refHeight": 1080,
-                        "refWidth": 1920,
-                        "x": 312,
-                        "y": 150
-                    }
-                },
-                "refHeight": 1080,
-                "refWidth": 1920,
-                "widgetId": "quick_actions",
-                "x": 312,
-                "y": 150
-            },
-            {
                 "id": "widget_neural_dashboard_resources_1798654938876",
                 "lockBehavior": "hide",
                 "monitors": [
@@ -291,10 +249,10 @@
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
-                        "x": 1370,
-                        "y": 191.35440613026822,
+                        "refHeight": 1200,
                         "refWidth": 1920,
-                        "refHeight": 1200
+                        "x": 1370,
+                        "y": 191.35440613026822
                     }
                 },
                 "refHeight": 1200,
@@ -312,10 +270,10 @@
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
-                        "x": 701.7,
-                        "y": 171.42857142857144,
+                        "refHeight": 1200,
                         "refWidth": 1920,
-                        "refHeight": 1200
+                        "x": 701.7,
+                        "y": 171.42857142857144
                     }
                 },
                 "refHeight": 1200,
@@ -333,10 +291,10 @@
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
-                        "x": 1623,
-                        "y": 191.35440613026822,
+                        "refHeight": 1200,
                         "refWidth": 1920,
-                        "refHeight": 1200
+                        "x": 1623,
+                        "y": 191.35440613026822
                     }
                 },
                 "refHeight": 1200,
@@ -354,10 +312,10 @@
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
-                        "x": 1370,
-                        "y": 770,
+                        "refHeight": 1200,
                         "refWidth": 1920,
-                        "refHeight": 1200
+                        "x": 1370,
+                        "y": 770
                     }
                 },
                 "refHeight": 1200,
@@ -365,6 +323,69 @@
                 "widgetId": "neural_search",
                 "x": 1370,
                 "y": 770
+            },
+            {
+                "id": "widget_media_lyrics_1798657784875",
+                "lockBehavior": "hide",
+                "monitors": [
+                    "eDP-1"
+                ],
+                "placementStrategy": "free",
+                "positions": {
+                    "eDP-1": {
+                        "x": 664.8,
+                        "y": 370,
+                        "refWidth": 1920,
+                        "refHeight": 1200
+                    }
+                },
+                "refHeight": 1200,
+                "refWidth": 1920,
+                "widgetId": "media_lyrics",
+                "x": 664.8,
+                "y": 370
+            },
+            {
+                "id": "widget_media_neural_1798658026972",
+                "lockBehavior": "hide",
+                "monitors": [
+                    "eDP-1"
+                ],
+                "placementStrategy": "free",
+                "positions": {
+                    "eDP-1": {
+                        "x": 60,
+                        "y": 760,
+                        "refWidth": 1920,
+                        "refHeight": 1200
+                    }
+                },
+                "refHeight": 1200,
+                "refWidth": 1920,
+                "widgetId": "media_neural",
+                "x": 60,
+                "y": 760
+            },
+            {
+                "id": "widget_wellbeing_screen_ring_1798659336839",
+                "lockBehavior": "hide",
+                "monitors": [
+                    "eDP-1"
+                ],
+                "placementStrategy": "free",
+                "positions": {
+                    "eDP-1": {
+                        "x": 312,
+                        "y": 171.42857142857144,
+                        "refWidth": 1920,
+                        "refHeight": 1200
+                    }
+                },
+                "refHeight": 1200,
+                "refWidth": 1920,
+                "widgetId": "wellbeing_screen_ring",
+                "x": 312,
+                "y": 171.42857142857144
             }
         ],
         "animateWallpaperChanges": true,
@@ -491,7 +512,7 @@
         "wallpaperAnimation": "random",
         "wallpaperEngineAssetsPath": "",
         "wallpaperEngineId": "",
-        "wallpaperPath": "$HOME/.config/illogical-impulse/presets/Neural Expressive.png",
+        "wallpaperPath": "$HOME/.config/illogical-impulse/presets/Nural Experience - Fork.png",
         "widgets": {
             "ai_chat": {
                 "enable": false,
@@ -1327,7 +1348,7 @@
                 "colorVariant": "onSurface",
                 "enable": false,
                 "placementStrategy": "free",
-                "widgetSize": 100,
+                "widgetSize": 120,
                 "x": 200,
                 "y": 200
             },
@@ -1959,6 +1980,8 @@
                 "x": 400,
                 "y": 120
             },
+            "showOnlyOnSingleMonitor": false,
+            "targetMonitor": "",
             "timer_countdown": {
                 "enable": false,
                 "placementStrategy": "free",
@@ -2281,9 +2304,7 @@
                 "placementStrategy": "free",
                 "x": 200,
                 "y": 200
-            },
-            "showOnlyOnSingleMonitor": false,
-            "targetMonitor": ""
+            }
         },
         "windowZoomLiveCapture": true,
         "windowZoomOnOverview": true,
@@ -2497,12 +2518,12 @@
             "integratedPopups": true,
             "integratedSessionMenu": true,
             "integratedWallpaperBrowser": true,
+            "onlyShowOnSingleMonitor": false,
             "pinMediaBubble": false,
             "shape": "island",
+            "singleMonitorName": "",
             "timerAtHand": false,
-            "wallpaperBrowserStyle": "row",
-            "onlyShowOnSingleMonitor": false,
-            "singleMonitorName": ""
+            "wallpaperBrowserStyle": "row"
         },
         "indicators": {
             "notifications": {
@@ -2626,6 +2647,7 @@
             "recentCount": 3,
             "recentIcons": true
         },
+        "onlyShowOnSingleMonitor": false,
         "passwordManager": {
             "autoLock": 15,
             "clipboardClear": 30,
@@ -2687,6 +2709,7 @@
             "showPercentageText": true,
             "swapWarningThreshold": 85
         },
+        "screenList": [],
         "searchWidget": {
             "colorMode": "tertiary",
             "sculptVariant": "display",
@@ -2694,6 +2717,7 @@
             "sizeMode": "compact"
         },
         "sidebarClickOpen": true,
+        "singleMonitorName": "",
         "sizes": {
             "height": 40,
             "width": 44
@@ -2806,7 +2830,7 @@
             "enableTooltips": true,
             "popupScaleMultiplier": 1
         },
-        "topLeftIcon": "microsoft",
+        "topLeftIcon": "arch",
         "transparentGlow": true,
         "useMaterialSymbolForTopLeftIcon": false,
         "utilButtons": {
@@ -2869,10 +2893,7 @@
                 0,
                 10
             ]
-        },
-        "onlyShowOnSingleMonitor": false,
-        "singleMonitorName": "",
-        "screenList": []
+        }
     },
     "battery": {
         "automaticSuspend": true,
@@ -3117,9 +3138,9 @@
             "hideOnFullscreen": true,
             "holdToReveal": true,
             "holdToRevealMs": 750,
+            "keepDashboardLoaded": true,
             "quietWindowMs": 1200,
-            "sideExpandDwellMs": 160,
-            "keepDashboardLoaded": true
+            "sideExpandDwellMs": 160
         },
         "dashboard": {
             "pages": [
@@ -3610,10 +3631,10 @@
                 "swipeRight": "workspacePrev",
                 "swipeUp": "appDrawer"
             },
+            "targetMonitor": "auto",
             "transform": "auto",
             "velocityThreshold": 650,
-            "visualFeedback": true,
-            "targetMonitor": "auto"
+            "visualFeedback": true
         },
         "touchpadGestures": {
             "bindings": [
@@ -3651,6 +3672,17 @@
             "enable": true,
             "trackedDistance": 280
         }
+    },
+    "language": {
+        "aiModel": "gemini-3.8-flash",
+        "translator": {
+            "defaultSourceLanguage": "auto",
+            "defaultTargetLanguage": "auto",
+            "engine": "auto",
+            "sourceLanguage": "auto",
+            "targetLanguage": "co"
+        },
+        "ui": "en_US"
     },
     "launcher": {
         "pinnedApps": [
@@ -3811,6 +3843,7 @@
         "audioBitrate": 0,
         "audioCodec": "any",
         "defaultFormat": "best",
+        "downloadPath": "$HOME/Downloads",
         "embedMetadata": true,
         "enabled": true,
         "extraArgs": "",
@@ -3825,8 +3858,7 @@
         "useAria2c": false,
         "videoCodec": "any",
         "videoResolution": "best",
-        "writeThumbnail": false,
-        "downloadPath": "$HOME/Downloads"
+        "writeThumbnail": false
     },
     "monitorApp": {
         "enable": true,
@@ -4142,6 +4174,15 @@
             "rotateDegrees": 0
         }
     },
+    "policies": {
+        "ai": 1,
+        "anki": 0,
+        "phone": 1,
+        "player": 0,
+        "translator": 1,
+        "wallpapers": 0,
+        "weeb": 0
+    },
     "programsApp": {
         "enable": true,
         "openFloating": true
@@ -4243,12 +4284,12 @@
         "recordAudio": true,
         "recordMic": false,
         "resolution": "native",
+        "savePath": "$HOME/Videos",
         "service": "obs",
         "showEditPrompt": true,
         "showNotifications": true,
         "useGpu": true,
-        "useToolbar": false,
-        "savePath": "$HOME/Videos"
+        "useToolbar": false
     },
     "screenShader": {
         "extraShaderDirs": [],
@@ -4308,7 +4349,7 @@
             "textFadeIn": true,
             "thinkingDefault": ""
         },
-        "bannerImage": "$HOME/.config/illogical-impulse/presets/Neural Expressive_banner.png",
+        "bannerImage": "$HOME/.config/illogical-impulse/presets/Nural Experience - Fork_banner.png",
         "booru": {
             "allowNsfw": false,
             "defaultProvider": "yandere",
@@ -4344,6 +4385,8 @@
             "greetingSubtextMode": "uptime"
         },
         "enableBanner": false,
+        "keepLeftSidebarLoaded": true,
+        "keepRightSidebarLoaded": true,
         "position": "default",
         "quickSliders": {
             "enable": false,
@@ -4595,9 +4638,7 @@
             "enable": false
         },
         "useCustomBanner": false,
-        "volumeDialogMediaWidget": true,
-        "keepRightSidebarLoaded": true,
-        "keepLeftSidebarLoaded": true
+        "volumeDialogMediaWidget": true
     },
     "soundcore": {
         "model": "SoundcoreA3028"
@@ -4913,21 +4954,21 @@
         }
     },
     "wallpaperSelector": {
+        "customDefaultPath": "$HOME/Pictures/Wallpapers",
+        "directories": [],
         "sortField": "modified",
         "sortReversed": false,
         "useCustomDefaultPath": false,
-        "useSystemFileDialog": false,
-        "customDefaultPath": "$HOME/Pictures/Wallpapers",
-        "directories": []
+        "useSystemFileDialog": false
     },
     "wallpapers": {
-        "service": "wallhaven",
-        "showAnimeResults": false,
-        "sort": "favourites",
         "paths": {
             "download": "$HOME/Pictures/Wallpapers",
             "nsfw": "$HOME/Pictures/Wallpapers/NSFW"
-        }
+        },
+        "service": "wallhaven",
+        "showAnimeResults": false,
+        "sort": "favourites"
     },
     "weatherApp": {
         "enable": true,
@@ -4947,26 +4988,6 @@
     "windows": {
         "centerTitle": true,
         "showTitlebar": true
-    },
-    "language": {
-        "aiModel": "gemini-3.8-flash",
-        "translator": {
-            "defaultSourceLanguage": "auto",
-            "defaultTargetLanguage": "auto",
-            "engine": "auto",
-            "sourceLanguage": "auto",
-            "targetLanguage": "co"
-        },
-        "ui": "en_US"
-    },
-    "policies": {
-        "ai": 1,
-        "anki": 0,
-        "phone": 1,
-        "player": 0,
-        "translator": 1,
-        "wallpapers": 0,
-        "weeb": 0
     },
     "workSafety": {
         "enable": {

@@ -3,13 +3,18 @@
     "name": "Nural Experience - Fork",
     "author": "Gishankrishka",
     "description": "Nural Expensive - Copy",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "configVersion": 37,
     "config": "config.json",
     "screenshots": [
         "screenshots/1-de3132cc.png"
     ],
     "changelog": [
+        {
+            "version": "1.0.1",
+            "date": "2026-12-31",
+            "notes": "patch"
+        },
         {
             "version": "1.0.0",
             "date": "2026-12-31",
