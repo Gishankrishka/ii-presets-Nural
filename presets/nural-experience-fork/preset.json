@@ -1,0 +1,21 @@
+{
+    "schema": 1,
+    "name": "Nural Experience - Fork",
+    "author": "Gishankrishka",
+    "description": "Nural Expensive - Copy",
+    "version": "1.0.0",
+    "configVersion": 37,
+    "config": "config.json",
+    "screenshots": [
+        "screenshots/1-de3132cc.png"
+    ],
+    "changelog": [
+        {
+            "version": "1.0.0",
+            "date": "2026-12-31",
+            "notes": "First release."
+        }
+    ],
+    "wallpaper": "wallpaper.png",
+    "banner": "banner.png"
+}
